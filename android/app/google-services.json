@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "444404413255",
+    "project_id": "waleed-database-29aea",
+    "storage_bucket": "waleed-database-29aea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444404413255:android:15c20b3fef41abc46b1262",
+        "android_client_info": {
+          "package_name": "com.example.focus_timer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFSrnERBXLVszyUMTrbdVSmLY7ruVCzyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444404413255:android:6b5475bc9eedd0c36b1262",
+        "android_client_info": {
+          "package_name": "com.example.mad_lesson20_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFSrnERBXLVszyUMTrbdVSmLY7ruVCzyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444404413255:android:f6b202a78d574dec6b1262",
+        "android_client_info": {
+          "package_name": "com.example.newclab09"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFSrnERBXLVszyUMTrbdVSmLY7ruVCzyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
